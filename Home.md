@@ -1,13 +1,15 @@
 #Welcome to the YinzTracker wiki!
 
 ##Feature RoadMap
-### Fist Beta
+### Release 1.0
+
+#### Fist Beta
 
 * Be able to add a place with multiple buses/stops
 * Be able to delete places
 * Display pending bus time from place.
 
-### Second Beta
+#### Second Beta
 
 * Settings
     + Allow auto open of place
@@ -15,7 +17,7 @@
 * Place edit
 * Add Google Maps for bus location
 
-## First Release Reach goals
+### First Release Reach goals
 
 * GPS aware display of places
 * Re-Order Places
