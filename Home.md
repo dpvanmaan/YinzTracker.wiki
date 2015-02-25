@@ -6,3 +6,4 @@ This app is designed as a convenience for people in Pittsburgh, who know how to 
 WARNING: This software is in the very early stages. Use with caution.
 
 For more information about the development see:
+* [[Roadmap | Roadmap]] for a list of upcoming features.
